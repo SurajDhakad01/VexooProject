@@ -1,0 +1,7 @@
+numpy
+pandas
+datasets
+transformers
+torch
+scikit-learn
+accelerate
